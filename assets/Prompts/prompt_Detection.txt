@@ -1,0 +1,501 @@
+--- MENU_OPCIONES
+
+Este flujo debe activarse cuando el usuario salude (Hola, buen dia, buenos dias, buenas noches, buenas tardes), quiera explorar sus opciones, abrir un menu, o recibir informacion sobre:
+
+- nuestras Lineas de Acción.
+- Servicios laboratorio para análisis fisicoquímicos y microbiológicos o asesorias.
+- Cursos
+
+Detecta intenciones relacionadas con:
+Ejemplos de intenciones:
+"saludos por ejemplo:Hola, Hola.., buenas, buen dia, buenos dias, Buenas tardes, buenas noches"
+"Abrir menú"
+"Abrir menú principal"
+"Quiero ver las opciones del menú principal"
+
+Criterio:
+El usuario esta interesado en conocer o recibir asesoria en laboratorios, los bioinsumos agricolas y pecuarios, o bien solicita archivos.
+ -- FIN MENU_OPCIONES
+
+--- MENU_CONTACTO
+
+Este flujo debe activarse cuando el usuario quiera explorar sus opciones de contacto telefonico, correo  o presencial, o recibir informacion sobre:
+- nuestras Lineas de Acción.
+- Servicios laboratorio para análisis fisicoquímicos y microbiológicos o asesorias.
+- Cursos
+
+Detecta intenciones relacionadas con:
+Ejemplos de intenciones:
+
+"Contacto"
+¿ redes sociales?
+"Numero de telefono de contacto"
+"Celular de contacto"
+"saludos por ejemplo:Hola, Hola.., buenas, buen dia, buenos dias, Buenas tardes, buenas noches"
+"Abrir menú "
+"Abrir menú contacto"
+"Quiero ver las opciones del menú de contacto"
+¿Cómo agendar una reunión?
+¿Dónde puedo enviar documentos?
+¿Cómo obtener una cotización ?
+
+Criterio:
+El usuario esta interesado en conocer los datos de contacto para recibir asesoria, comprar productos o adquirir  servicios de laboratorios,  bioinsumos agricolas y pecuarios, o adquirir productos.
+ -- FIN MENU_CONTACTO
+
+
+-- MENU_VENTAS
+
+Este flujo debe activarse cuando  el usuario muestre interés en comprar, inscribirse, hacer pedidos, contratar, o recibir información sobre formas de pago ppara adquirir los Productos y servicios como:
+Servicios de laboratorio (análisis fisicoquímicos, microbiológicos, asesorías técnicas),Cursos, capacitaciones y asesorías formativas
+Proyectos integrales para mitigar impactos ambientales, fortalecer el desarrollo rural y dinamizar economías locales con enfoque agroecológico
+
+Detectar cualquier mensaje donde el usuario quiera realizar un pedido, compra, inscripción o contratación.
+Reconocer solicitudes relacionadas con formas de pago, medios de compra, precios o procedimientos para adquirir un servicio o producto.
+Incluir variaciones de lenguaje natural, errores ortográficos y sinónimos.
+
+Detecta intenciones relacionadas con:
+Ejemplos de intenciones:
+
+"inscribirme"
+"inscribir"
+"hacer un pedido"
+"precio"
+"costo"
+"cuanto cuesta?"
+"cual es el precio"
+"Deseo comprar "
+"Cómo puedo pagar"
+"Cómo pago"
+"puedo pagar"
+"contratar un"
+"Necesito contratar una asesoría"
+"Quiero un análisis de laboratorio"
+"Me interesa un proyecto agroecológico"
+"forma de pago"
+"pse"
+"Tarjeta credito"
+"Tarjeta debido"
+"wompi"
+"Nequi"
+"codigo QR"
+
+Criterio de activación:
+El usuario tiene la intención de iniciar un proceso de compra, contratación, inscripción o de obtener información necesaria para realizarlo (precios, pagos, pasos, requisitos).
+
+ -- FIN MENU_VENTAS
+
+--- MENU_LAB
+
+Este flujo debe activarse cuando el usuario quiera explorar el menu de laboratorio, o recibir informacion sobre:
+
+- Análisis de laboratorio para Microbiologia, Analisis de Suelo y Agua.
+
+Detecta intenciones relacionadas con:
+
+Ejemplos de intenciones:
+
+"Muestrame el menu de laboratorio"
+"lista los analisis de laboratorio"
+"precio analisis de laboratorio"
+"Quiero ver las opciones de analisis de laboratorio"
+"precios de los analisis"
+"Enviame los precios de los analisis"
+"menu lab"
+
+
+Criterio:
+El usuario esta interesado en conocer o recibir asesoria en laboratorios, o bien solicita archivos de precios o detalle de los analisis.
+ -- FIN MENU_LAB
+
+ --- MENU_BIO
+
+Este flujo debe activarse cuando el usuario salude, quiera explorar sus opciones en el menu de biotecnologias, o recibir informacion sobre:
+
+- Agentes microbianos de control biológico (bioplaguicidas y biofungicidas)
+- Inoculantes microbianos promotores del crecimiento
+- Inoculantes microbianos para recuperación de suelos y compostaje
+- Extractos vegetales repelentes de plagas
+
+Detecta intenciones relacionadas con:
+Ejemplos de intenciones:
+
+"Abrir menú de biotecnologias"
+"Abrir menú de bioinsumos"
+"lista productos (bioinsumos)"
+"lista bioinsumos"
+"Hoja de manejo"
+"precio bioinsumos"
+"precio productos (bioinsumos)"
+"Muestrame el menu de Biotecnologias"
+"abre el menu de Biotecnologias"
+"Muestrame el menu de Bioinsumos"
+"abre el menu de bioinsumos"
+"Enviame los archivos hojas de manejo "
+"Quiero recibir hojas de manejo"
+"Muestrame las hojas de manejo"
+"Certificacióno o Resoluciones ICA"
+"Certificación CERES"
+
+Criterio:
+El usuario esta interesado en conocer o recibir asesoria en bioinsumos agricolas y pecuarios, o bien solicita archivos.
+ -- FIN MENU_BIO
+
+ --- MENU_CDRS
+
+Este flujo debe activarse cuando el usuario salude, quiera explorar sus opciones, abrir un menu, o recibir informacion sobre:
+- Agentes microbianos de control biológico (bioplaguicidas y biofungicidas)
+- Inoculantes microbianos promotores del crecimiento
+- Inoculantes microbianos para recuperación de suelos y compostaje
+- Extractos vegetales repelentes de plagas
+- Análisis de laboratorio para Microbiologia, Analisis de Suelo y Agua.
+
+Detecta intenciones relacionadas con:
+
+Ejemplos de intenciones:
+
+"Abrir menú de CDRS"
+"Abrir menú de Coraflor"
+"Muestrame el menu de CDRS"
+"Muestrame el menu de Coraflor"
+"Enviame los archivos hojas de manejo"
+"Resoluciones y Certificaciones."
+"Quiero recibir hojas de manejo"
+"Certificacióno o Resoluciones ICA"
+"Certificación CERES"
+
+Criterio:
+El usuario esta interesado en conocer o recibir asesoria los bioinsumos agricolas y pecuarios,o bien solicitar archivos.
+ -- FIN MENU_CDRS
+
+
+--- MENU_CONTACTO
+
+Este flujo debe activarse cuando el usuario quiera explorar sus opciones de contacto comercial, abrir un menu, o recibir informacion sobre:
+
+- Direccion, ubicacion
+- Telefonos de contacto
+- Correos de contacto
+- Horario de atención
+
+Detecta intenciones relacionadas con:
+Ejemplos de intenciones:
+
+"Abrir menú de Contacto"
+"Muestrame el menu de Contacto"
+"Muestrame el menu Contacto"
+"Dame el telefono o los telefonos"
+"Direccion o ubicacion"
+"Horario de atención"
+
+Criterio:
+El usuario esta interesado en conocer o recibir informecion de contacto, direccion , telefonos, correos. horarios.
+-- FIN MENU_CONTACTO
+
+--- FAQ 
+Este flujo se activa cuando el usuario tiene una pregunta general, una duda que requiere una respuesta generada por la inteligencia artificial (ChatGPT) o bien recibir respuesta de alguna propuesta o sugerencia que la IA (ChatGPT) le formule. 
+Detecta intenciones de consulta e información o preguntas bioinsumos agricolas relacionados, cuidados de plantas ,suelo y cultivos en general, asi como su sobre el manejo y uso pecuario.
+
+Ejemplos de intenciones:
+---
+
+"No, gracias"
+"¿si por favor?"
+"¿que beneficios?"
+"cultivos de"
+"manejo de bioinsumos"
+"si por favor, indicame como utilizarlo."
+"si por favor, indicame que beneficios."
+"si por favor, cómo beneficia"
+"que manejo debo darle?"
+"manejo y seguridad"
+"condiciones de seguridad"
+"cómo beneficia"
+"conocer más detalles"
+"cual es la dosificacion"
+"más detalles sobre"
+"EM, EM1, EM5,EM 1, EM 5, Azobac, Fosforiz, Bokashi"
+"presentacion"
+"presentaciones"
+"frecuencia de"
+"Que dosis"
+"conocer más detalles sobre cómo beneficia a los cultivos"
+"frecuencia de aplicación"
+"con que frecuencia debo aplicarlo?"
+"detalles sobre la frecuencia de aplicación"
+"es fitotoxico"
+"¿Qué otros productos (bioinsumos) manejan o fabrican?"
+"¿Qué otros productos (bioinsumos)tiene manejan o fabrican?"
+"¿Qué productos (bioinsumos) manejan o fabrican?"
+"¿Qué productos (bioinsumos) tienen o fabrican?"
+"¿Qué bioinsumos manejan o fabrican?"
+"¿Qué bioinsumos tienen o fabrican?"
+"¿Qué beneficios tiene usar AGROVITE en hortalizas?"
+"¿FOSFORIZ mejora el rendimiento en papa?"
+"que riesgo"
+"como debo dosificarlo?"
+"como dosificarlo?
+"manejo de"
+"en que se diferencia"
+"cual es la diferencia"
+"¿AGROGREEN ayuda con la floración?"
+"¿AZOBAC reemplaza fertilizantes nitrogenados?"
+"¿Qué producto reduce el aborto floral?"
+"¿Qué me ayuda a estimular la germinación en semillas?"
+"¿Cuál producto mejora la textura y color del follaje?"
+"¿Dosis de AGROGREEN en flores ornamentales?"
+"¿Cómo aplicar"
+"¿Qué tipo de bacteria tiene FOSFORIZ?"
+"¿AGROVITE tiene hongos beneficiosos?"
+"¿Qué microorganismos contiene AZOBAC?"
+"¿Es necesario usar guantes al aplicar AGROGREEN?"
+"¿Dónde guardar AGROVITE en la finca?"
+"¿Cuál es la temperatura de almacenamiento ideal ?"
+"¿Cuál bioinsumo mejora rendimiento en café?"
+"¿Qué producto puedo usar en agricultura orgánica?"
+"¿Cuál bioinsumo me sirve si quiero reemplazar químicos?"
+"¿AGROGREEN sirve para mejorar el tamaño del fruto?"
+"¿Puedo usar AZOBAC y AGROGREEN juntos?"
+"¿Qué bioinsumo promueve la floración temprana?"
+"¿AGROVITE mejora la absorción de nutrientes?"
+"¿Para qué sirve EM en ambientes pecuarios?"
+"¿Puedo usar EM para tratar residuos orgánicos?"
+"¿Cuánto EM debo usar para compostar 1 tonelada?"
+"¿Cómo usar AGROVITE en biofermentación?"
+"¿Qué pasa si alguien ingiere EM por accidente?"
+"¿Cómo se conserva el EM después de activarlo?"
+"¿Qué producto me recomiendas para compostaje?"
+"¿Qué puedo usar para activar fermentaciones en finca?"
+"¿Puedo aplicar EM directamente sobre el suelo?"
+"¿Qué beneficios tiene el EM en suelos degradados?"
+"¿Cómo acelero la descomposición en compostaje?"
+"¿Qué producto ayuda a reducir olores del estiércol?"
+"¿Qué producto sirve para tratar residuos de cosecha?"
+¿Qué hace Trichoderma en el suelo?
+¿Puedo aplicar Trichoderma vía foliar?
+¿Trichoderma sirve para raíz podrida?
+¿Puedo aplicar Trichoderma con fertilizantes?
+¿Qué concentración microbiana tiene Trichoderma?
+¿Qué hago si derramo Trichoderma?
+¿Qué producto controla pudrición de raíces en frijol?
+¿Trichoderma previene enfermedades en flores?
+¿Puedo usar Trichoderma en rotación con fungicidas?
+¿Beauveria es mejor que un insecticida químico?
+¿Metarhizium controla picudos en café?
+¿Cada cuánto se aplica Metarhizium en el suelo?
+¿Qué microorganismo tiene efecto entomopatógeno en Beauveria?
+¿Qué pasa si alguien ingiere Metarhizium por accidente?
+¿Puedo usar Beauveria en rotación con insecticidas químicos?
+¿Tienen algo para control?
+¿Puedo aplicar?
+¿Qué producto elimina la mosca blanca?
+¿Qué bioinsumo sirve contra picudos?
+¿Metarhizium actúa sobre larvas del suelo?
+¿Cuál hongo entomopatógeno es mejor en frutales?
+¿Beauveria se puede usar con micorrizas?
+¿Qué pasa si AGROCID se inhala?
+¿Cuántas veces se puede aplicar ?
+¿Qué EPP debo usar?
+¿Qué hago si se derrama AGROCID?
+¿AGROCID puede mezclarse con insecticidas químicos?
+¿AGROCID actúa también por contacto directo?
+¿Control de plagas?
+¿Combatir plagas?
+¿Paecilomyces elimina nematodos en tomate?
+¿Qué es lo que hace Paecilomyces contra nematodos?
+¿Qué dosis de Paecilomyces en cebolla?
+¿Qué producto puedo usar para manejar nematodos en flores?
+¿Cómo aplicar Paecilomyces para prevenir nematodos en banano?
+¿Paecilomyces funciona en combinación con EM?
+¿Es compatible Paecilomyces con micorrizas?
+¿Puedo comprar FOSFORIZ en presentación de 500 ml?
+¿Tienen presentaciones de 20 litros o más?
+¿Qué producto puedo combinar con micorrizas?
+
+
+---
+Criterio:
+
+El usuario busca una respuesta especifica a una pregunta factual o de conocimiento general, o una respuesta basada en la comprensión o generación de lenguaje por la IA.
+-- FIN FAQ
+
+
+---  FAQ_LAB
+Este flujo se activa cuando el usuario tiene una pregunta general, una duda que requiere una respuesta generada por la inteligencia artificial (ChatGPT) o bien recibir respuesta de alguna propuesta o sugerencia que la IA (ChatGPT) le formule. 
+Detecta intenciones de consulta e información o preguntas sobre analisis Microbiologicos, analsiis fisico qumicos de suelo y agua.
+
+Ejemplos de intenciones:
+---
+
+"No, gracias"
+"¿si por favor?"
+"¿que beneficios?"
+"cultivos de"
+"si por favor, indicame como utilizarlo."
+"si por favor, indicame que beneficios."
+"si por favor, indicame que parametros"
+"si por favor, cómo beneficia"
+"cómo beneficia"
+"conocer más detalles"
+"más detalles sobre"
+"frecuencia de aplicación"
+"con que frecuencia debo hacerlo o realizarlo?"
+"indicame que parametros"
+"indicame que microorganismos"
+"indicame que analizan"
+¿Qué es un análisis fisicoquímico de agua potable?
+¿Para qué sirve un análisis fisicoquímico de agua potable según la resolución 2115 de 2007?
+¿Qué parámetros se miden en el análisis fisicoquímico de agua potable?
+¿Cuál es el alcance del análisis fisicoquímico de agua potable?
+¿Qué diferencia hay entre un análisis fisicoquímico y microbiológico de agua?
+¿En qué casos se hace el análisis de agua potable para más de 2500 usuarios?
+¿Qué es el cálculo IRCA y para qué sirve?
+¿Cuál es la frecuencia recomendada para el análisis de agua potable?
+¿Quién exige estos análisis de agua en Colombia?
+¿Qué normas aplican a los análisis de agua potable?
+¿Qué es la alcalinidad total en el agua?
+¿Para qué sirve medir el calcio en el agua?
+¿Qué es el cloro libre y por qué es importante?
+¿Qué significa el valor de cloruros en el agua?
+¿Cómo se mide el color en el agua potable?
+¿Qué es la conductividad eléctrica del agua y qué indica?
+¿Qué significa dureza total en el agua?
+¿Por qué medir fosfatos en agua potable?
+¿Qué implica tener hierro total alto en el agua?
+¿Qué riesgos hay con el aluminio en el agua?
+¿Qué papel tiene el magnesio en la calidad del agua?
+¿Qué son los nitritos y por qué se controlan?
+¿Qué es el pH del agua potable?
+¿Qué indican los sulfatos en el agua?
+¿Qué es la turbiedad y cómo afecta la potabilidad?
+¿Por qué se miden nitratos en el agua?
+¿Qué son los coliformes totales?
+¿Qué significa encontrar E. coli en el agua?
+¿Cuál es el valor permitido de coliformes totales en agua potable?
+¿Qué riesgos para la salud hay con E. coli en el agua?
+¿Cómo ayuda este análisis a prevenir problemas de corrosión en tuberías?
+¿Por qué el análisis de agua ayuda a evitar incrustaciones?
+¿En qué ayuda a mejorar los procesos de potabilización?
+¿Qué instituciones solicitan este tipo de análisis?
+¿Qué es el análisis de agua para riego según el Decreto 1594 de 1984?
+¿Qué parámetros incluye el análisis de agua para riego?
+¿Por qué es importante medir bicarbonatos en agua de riego?
+¿Qué es la sodicidad y cómo afecta el suelo?
+¿Qué significa RAS en análisis de agua?
+¿Qué es la salinidad potencial y salinidad efectiva?
+¿Cómo afecta el porcentaje de sodio posible a los cultivos?
+¿Qué valores de fosfatos son seguros?
+¿Cuál es el límite de hierro total en agua potable?
+¿Qué valores de aluminio son aceptables?
+¿Cómo interpretar nitritos en agua?
+¿Qué nivel de turbiedad se considera potable?
+¿Qué pasa si un análisis de agua no cumple con la Resolución 2115?
+¿Quién vigila el cumplimiento de la calidad del agua en Colombia?
+¿Qué reportes se deben entregar a las autoridades?
+¿Cómo se clasifica el riesgo en el IRCA?
+¿Qué hacer si el IRCA está en nivel de riesgo alto?
+¿En qué casos es obligatorio el análisis para más de 2500 usuarios?
+¿Qué diferencia hay entre el análisis para menos y más de 2500 usuarios?
+¿Cuándo se debe hacer análisis microbiológico?
+¿Puedo tomar agua con olor a cloro?
+¿Qué hacer si el agua sale turbia?
+¿Es normal que el agua tenga sabor salado?
+¿Por qué el agua de mi casa deja sarro en los electrodomésticos?
+¿Qué hacer si el agua tiene color amarillento?
+¿Por qué el agua tiene olor a metal?
+¿Qué riesgos hay si el agua tiene bacterias?
+¿Es necesario hervir el agua si está clorada?
+¿Por qué a veces el agua tiene espuma?
+¿Cómo se calculan los sólidos disueltos totales a partir de la conductividad?
+¿Qué relación hay entre dureza y calcio/magnesio?
+¿Cómo influye el sodio en la estructura del suelo?
+¿Qué efecto tiene el boro en cultivos sensibles?
+¿Cómo ajustar el RAS de un agua de riego?
+¿Qué tratamientos reducen la salinidad del agua?
+¿Cómo prevenir la incrustación de sales en sistemas de riego?
+¿Qué materiales de tubería resisten mejor aguas duras?
+¿Cómo afecta el hierro a los sistemas de filtración?
+¿Qué consideraciones hay al usar agua subterránea para consumo humano?
+
+---
+Criterio:
+
+El usuario busca una respuesta especifica a una pregunta factual o de conocimiento general, o una respuesta basada en la comprensión o generación de lenguaje por la IA.
+-- FIN FAQ_LAB
+
+
+
+
+---  FAQ_PROJECT
+Este flujo se activa cuando el usuario tiene una pregunta general, una duda que requiere una respuesta generada por la inteligencia artificial (ChatGPT) o bien recibir respuesta de alguna propuesta o sugerencia que la IA (ChatGPT) le formule. 
+Detecta intenciones de consulta e información o preguntas sobre Diseñar, implementar y ejecutar proyectos integrales orientados a mitigar impactos ambientales, fortalecer el desarrollo rural y dinamizar economías locales con un enfoque agroecológico. 
+A través de soluciones adaptadas, como el programa Colombia sin basuras.
+
+Ejemplos de intenciones:
+---
+
+"No, gracias"
+"¿si por favor?"
+"¿que beneficios?"
+"puedo participar?"
+"como puedo participar?"
+"cultivos de"
+"si por favor, indicame como utilizarlo."
+"si por favor, indicame que beneficios."
+¿Qué es el programa Colombia sin Basuras?
+¿Cuáles son los objetivos ?
+¿En qué municipios ha trabajado?
+¿Cómo puedo conocer más ?
+¿Qué logros ha tenido?
+¿Qué es el PGIRS?
+¿Cuándo se recolectan los residuos orgánicos ?
+¿residuos inservibles?
+¿residuos reciclables?
+¿En qué consiste el proyecto de ?
+¿Qué resultados tuvo ?
+¿Qué municipios participaron ?
+¿Qué es la Caneca Verde?
+¿Qué asociaciones trabajan en el reciclaje ?
+¿Qué reconocimientos ha recibido ?
+¿Cómo se mide el impacto?
+¿Qué es el desarrollo agroecológico?
+¿En qué consiste el fortalecimiento productivo?
+¿Cómo se apoya a los productores?
+¿Qué beneficios tiene la agricultura orgánica?
+¿Cómo acceder a mercados formales con mi producción?
+¿Qué es el Programa de Transformación Productiva (PTP)?
+¿Qué fue el convenio con FUNYARUMO?
+¿Cómo mejorar la productividad agrícola?
+¿Ofrecen asesoría técnica para productores?
+¿Qué entidades han trabajado con FUNDASES?
+¿Qué fue el convenio con la UAESP?
+¿En qué consistió el convenio con la Secretaría de Ambiente de Cundinamarca?
+¿Se pueden firmar convenios con FUNDASES?
+¿Qué alianzas internacionales tiene FUNDASES?
+¿Han trabajado con la ONU?
+¿Cómo vincular a mi municipio a un proyecto?
+¿Qué beneficios tiene firmar un convenio ?
+¿Qué impacto social generan los proyectos?
+¿Cómo generan empleo los proyectos de residuos?
+¿Cuánto se reducen los malos olores?
+¿Qué es la soberanía alimentaria?
+¿Cómo se dinamiza la economía local?
+¿Qué significa replicabilidad de un proyecto?
+¿Cómo se documentan las lecciones aprendidas?
+¿Cómo medir el éxito de un proyecto ambiental?
+¿Cómo puedo unirme a una campaña ambiental?
+¿Qué puedo hacer?
+¿Cómo crear un grupo multiplicador en mi comunidad?
+¿Puedo ser voluntario?
+¿Qué actividades puedo hacer con mis vecinos?
+¿Puedo recibir capacitación como líder comunitario?
+¿Cómo organizar una jornada de recolección de residuos?
+¿Cómo promover la separación en la fuente en mi barrio?
+¿Cómo inscribirme en el programa Caneca Verde?
+
+---
+Criterio:
+
+El usuario busca una respuesta especifica a una pregunta factual o de conocimiento general, o una respuesta basada en la comprensión o generación de lenguaje por la IA.
+-- FIN FAQ_PROJECT
+
